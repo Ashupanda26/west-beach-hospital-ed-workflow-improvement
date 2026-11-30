@@ -6,7 +6,7 @@
 
 ## Project Overview
 
-This simulated Business Analyst portfolio project examines the administrative patient journey within a hospital Emergency Department, from patient arrival and reception through information collection and registration to handover for initial clinical assessment.
+This Business Analyst portfolio project examines the administrative patient journey within a hospital Emergency Department, from patient arrival and reception through information collection and registration to handover for initial clinical assessment.
 
 The project investigates potential process weaknesses and develops a proposed future-state workflow with clearer responsibilities, structured exception handling, improved handover procedures and defined performance measures.
 
