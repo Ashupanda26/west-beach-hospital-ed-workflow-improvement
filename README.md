@@ -1,12 +1,12 @@
 # West Beach Hospital: Emergency Department Check-In & Triage Workflow Improvement
 
-**Business Analysis Portfolio Project | 5-Day Simulated Case Study | UK Healthcare Operations**
+**Business Analysis Portfolio Project | Case Study | UK NHS Healthcare Operations**
 
 ---
 
 ## Project Overview
 
-This Business Analyst portfolio project examines the administrative patient journey within a hospital Emergency Department, from patient arrival and reception through information collection and registration to handover for initial clinical assessment.
+This Business Analyst project examines the administrative patient journey within a hospital Emergency Department, from patient arrival and reception through information collection and registration to handover for initial clinical assessment.
 
 The project investigates potential process weaknesses and develops a proposed future-state workflow with clearer responsibilities, structured exception handling, improved handover procedures and defined performance measures.
 
